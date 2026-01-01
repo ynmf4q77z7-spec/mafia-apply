@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>마피아 지원서 작성</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>마피아 지원서</h1>
+  <div class="warning">
+    ⚠️ 허위 작성 시 영구 지원 불가 및 블랙리스트 등재<br>
+    ⚠️ 상세하게 작성하지 않을 경우 1차 불합격 처리됩니다.
+  </div>
+  <form id="applyForm">
+    <label>1. 닉네임 | 고유번호</label><input required>
+    <label>2. 나이 (18세 이상)</label><input required>
+    <label>3. 전쟁 차량 보유 여부</label><input>
+    <label>4. 조직 또는 팩션 경력</label><textarea></textarea>
+    <label>5. 인게임 접속 시간대</label><textarea></textarea>
+    <label>6. 서버 경고 횟수 | 이유</label><textarea></textarea>
+    <label>7. RP 법률 이해도</label>
+    <div class="radio">
+      <label><input type="radio" name="law"> 상</label>
+      <label><input type="radio" name="law"> 중</label>
+      <label><input type="radio" name="law"> 하</label>
+    </div>
+    <label>8. 총기 실력</label>
+    <div class="radio">
+      <label><input type="radio" name="gun"> 상</label>
+      <label><input type="radio" name="gun"> 중</label>
+      <label><input type="radio" name="gun"> 하</label>
+    </div>
+    <label>9. 매드무비 주소</label><input>
+    <label>10. 장점과 단점</label><textarea></textarea>
+    <label>11. 친분 인원</label><textarea></textarea>
+    <label>12. 지원 동기</label><textarea></textarea>
+    <label>13. 합격 후 포부</label><textarea></textarea>
+    <button type="submit" class="submit-btn">지원서 제출</button>
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

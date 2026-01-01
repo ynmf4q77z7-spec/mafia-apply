@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>관리자 페이지</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>관리자 전용</h1>
+  <input type="password" id="pw" placeholder="비밀번호">
+  <button onclick="login()">확인</button>
+  <pre id="data" style="display:none;"></pre>
+</div>
+<script>
+function login(){
+  if(document.getElementById('pw').value==='1234'){
+    document.getElementById('data').style.display='block';
+    document.getElementById('data').textContent =
+      JSON.stringify(JSON.parse(localStorage.getItem('applications')), null, 2);
+  } else alert('비밀번호 오류');
+}
+</script>
+</body>
+</html>
